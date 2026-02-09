@@ -1,0 +1,5 @@
+SUSTAINABLE FOREST MANAGEMENT
+
+This project focuses on leveraging data science,
+technology, and community-driven insights
+to support sustainable forest conservation.
